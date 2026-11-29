@@ -13,7 +13,7 @@ const { authenticateToken, invalidateUserCache } = require('../middleware/roleBa
 const mailer = require('../utils/mailer');
 const { createToken, consumeToken, sentRecently } = require('../utils/authTokens');
 
-const frontendUrl = () => (process.env.FRONTEND_URL || 'https://sunnatulashev7610.github.io/InnoUni.github.io/InnoUni').replace(/\/+$/, '');
+const frontendUrl = () => (process.env.FRONTEND_URL || 'https://gatheredubattle.netlify.app/InnoUni').replace(/\/+$/, '');
 
 // Mail problems must never break the request that triggered them
 async function sendVerification(db, userId, email) {
