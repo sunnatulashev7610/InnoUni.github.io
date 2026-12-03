@@ -7,6 +7,10 @@ on:
   pull_request:
     paths: ['InnoUni/backend/**', '.github/workflows/backend-tests.yml']
 
+# The tests only read the code, so the token gets read-only access
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
