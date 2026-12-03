@@ -193,6 +193,15 @@ A task is assigned to one student (`tasks.assigned_to`). The student submits an 
 - **CORS Configuration**: Proper cross-origin resource sharing
 - **SQL Injection Prevention**: Parameterized queries
 
+### Secrets rule
+
+This repository is public. Passwords, API keys, tokens and private emails never go into files, issues, pull requests or chat.
+
+- Real values live only in the host's Environment page (Render for the API, Netlify for the site) and in a local `backend/.env`, which is git-ignored.
+- `backend/.env.example` holds names and empty values only.
+- If a key was shown anywhere public by mistake, treat it as leaked: create a new one at the provider, put it in Render, and delete the old one.
+- The frontend writes user text with `textContent` only, never into `innerHTML`.
+
 ## 🌐 Deployment
 
 ### Development
